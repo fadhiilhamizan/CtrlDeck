@@ -1,0 +1,18 @@
+# Node / Electron (host)
+node_modules/
+host/out/
+host/dist/
+*.log
+
+# Flutter (client) — client/ has its own .gitignore after `flutter create`
+client/build/
+client/.dart_tool/
+client/.flutter-plugins*
+client/android/.gradle/
+client/android/local.properties
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
